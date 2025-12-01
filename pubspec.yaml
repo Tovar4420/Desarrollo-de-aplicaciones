@@ -1,0 +1,38 @@
+name: printloan
+description: "PrintLoan - Sistema de Préstamo de Impresoras y Maquinaria Industrial para Talleres de Tipografía"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Firebase
+  firebase_auth: ^5.1.0
+  firebase_core: ^3.0.0
+  cloud_firestore: ^5.0.0
+  
+  # State Management
+  provider: ^6.1.1
+  
+  # Utilities
+  intl: ^0.18.1
+  uuid: ^4.2.1
+  
+  # UI Components
+  fl_chart: ^0.66.0
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/

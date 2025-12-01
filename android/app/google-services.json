@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1043575613792",
+    "project_id": "printloan-app",
+    "storage_bucket": "printloan-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1043575613792:android:9671ba960f5331f6615605",
+        "android_client_info": {
+          "package_name": "com.example.printloan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7ffFgasydbyMlgtSoO8irJhkE3PMh6mE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
